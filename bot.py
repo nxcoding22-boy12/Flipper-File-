@@ -16,7 +16,7 @@ from telegram.ext import (
 )
 
 # Apna Bot Token yahan dalein
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
+BOT_TOKEN = "9180071257:AAGtZd6UOVd2RS1AD7ETETdLBoeguQqr_Sc"
 
 # 20 MB Limit (Bytes mein)
 MAX_FILE_SIZE = 20 * 1024 * 1024
